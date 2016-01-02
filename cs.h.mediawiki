@@ -2,3 +2,4 @@
 cs.h类库提供了一些类，有助于进行文章分词的工作统计
 
 * [[cs.h/word_freq]]
+* [[cs.h/entropy_array]]
